@@ -2,6 +2,8 @@
 
 I'm an MCA student at **PCCOE, Pune**, with a **B.Sc. in Mathematics** and an interest in software development and data analytics. I enjoy building practical projects and learning by doing.
 
+🌐 **[View my portfolio](https://sumansatyarth.github.io/)**
+
 - 🎓 Currently pursuing my MCA at PCCOE, Pune (2026–2028)
 - 🛠️ Building a Restaurant Management System in Python; a Tkinter interface and MySQL database are planned
 - 📊 Learning data analytics with Python and Power BI
